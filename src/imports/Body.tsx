@@ -161,7 +161,7 @@ type ButtonBackgroundImageAndTextProps = {
 
 function ButtonBackgroundImageAndText({ text }: ButtonBackgroundImageAndTextProps) {
   return (
-    <div className="bg-[#3a1f0e] content-stretch flex items-center justify-center py-[8px] relative rounded-[16px] shrink-0 w-full">
+    <div className="bg-[#171717] content-stretch flex items-center justify-center py-[8px] relative rounded-[16px] shrink-0 w-full">
       <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-center text-white w-[83.22px]">
         <p className="leading-[20px]">{text}</p>
       </div>
@@ -175,8 +175,8 @@ export default function Body() {
       <div className="absolute content-stretch flex flex-col gap-[48px] items-start left-0 max-w-[1280px] px-[24px] py-[80px] right-0 top-[730px]" data-name="Section">
         <div className="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full" data-name="Container">
           <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Heading 2">
-            <div className="flex flex-col font-['Be_Vietnam_Pro:Black',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[36px] w-full">
-              <p className="leading-[40px]">Why Food Bite?</p>
+            <div className="flex flex-col font-['Be_Vietnam_Pro:Black',sans-serif] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[36px] w-full">
+              <p className="leading-[40px]">Why Manager's Slice?</p>
             </div>
           </div>
           <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
@@ -250,7 +250,7 @@ export default function Body() {
           <div className="flex flex-row items-center max-w-[inherit] size-full">
             <div className="content-stretch flex items-center justify-between max-w-[inherit] px-[24px] relative w-full">
               <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Heading 2">
-                <div className="flex flex-col font-['Be_Vietnam_Pro:Black',sans-serif] h-[32px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[24px] w-[170.22px]">
+                <div className="flex flex-col font-['Be_Vietnam_Pro:Black',sans-serif] h-[32px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[24px] w-[170.22px]">
                   <p className="leading-[32px]">Popular Items</p>
                 </div>
               </div>
@@ -376,7 +376,7 @@ export default function Body() {
       </div>
       <div className="absolute content-stretch flex flex-col gap-[40px] items-start left-0 max-w-[1280px] px-[24px] py-[80px] right-0 top-[1756px]" data-name="Section">
         <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-name="Heading 2">
-          <div className="flex flex-col font-['Be_Vietnam_Pro:Black',sans-serif] h-[32px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[24px] text-center w-[252.22px]">
+          <div className="flex flex-col font-['Be_Vietnam_Pro:Black',sans-serif] h-[32px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[24px] text-center w-[252.22px]">
             <p className="leading-[32px]">Browse by Category</p>
           </div>
         </div>
@@ -483,7 +483,7 @@ export default function Body() {
           </BackgroundBorderBackgroundImage>
         </div>
       </div>
-      <div className="absolute bg-[#3a1f0e] content-stretch flex flex-col gap-[64px] items-start left-0 pb-[40px] pt-[64px] right-0 top-[2634px]" data-name="Footer">
+      <div className="absolute bg-[#171717] content-stretch flex flex-col gap-[64px] items-start left-0 pb-[40px] pt-[64px] right-0 top-[2634px]" data-name="Footer">
         <div className="max-w-[1280px] relative shrink-0 w-full" data-name="Container">
           <div className="gap-x-[48px] gap-y-[48px] grid grid-cols-[repeat(4,minmax(0,1fr))] grid-rows-[_235px] max-w-[inherit] px-[24px] relative w-full">
             <div className="col-1 content-stretch flex flex-col gap-[24px] items-start justify-self-stretch relative row-1 self-start shrink-0" data-name="Container">
@@ -538,8 +538,8 @@ export default function Body() {
                       <path d={svgPaths.p3d8f00c0} fill="var(--fill-0, #F5A623)" id="Icon" />
                     </svg>
                   </div>
-                  <div className="flex flex-col font-['Be_Vietnam_Pro:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[14px] w-[181.33px]">
-                    <p className="leading-[20px]">Main GT Rd, Wah, Pakistan</p>
+                  <div className="flex flex-col font-['Be_Vietnam_Pro:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[14px] w-[250.33px]">
+                    <p className="leading-[20px]">Multi Gardens B-17, Islamabad, Pakistan</p>
                   </div>
                 </div>
                 <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-full" data-name="Item">
@@ -552,7 +552,7 @@ export default function Body() {
                   </div>
                   <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Container">
                     <div className="flex flex-col font-['Be_Vietnam_Pro:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[14px] w-[125.88px]">
-                      <p className="leading-[20px]">+92 342 0564739</p>
+                      <p className="leading-[20px]">0339 1110028</p>
                     </div>
                   </div>
                 </div>
@@ -571,8 +571,8 @@ export default function Body() {
                       </div>
                     </div>
                     <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
-                      <div className="flex flex-col font-['Be_Vietnam_Pro:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[14px] w-[102.89px]">
-                        <p className="leading-[20px]">Closes 1:00 AM</p>
+                      <div className="flex flex-col font-['Be_Vietnam_Pro:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#94a3b8] text-[14px] w-[150.89px]">
+                        <p className="leading-[20px]">12:00 PM - 2:00 AM</p>
                       </div>
                     </div>
                   </div>
@@ -598,7 +598,7 @@ export default function Body() {
             <div className="relative shrink-0 w-full" data-name="Container">
               <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-center relative w-full">
                 <div className="flex flex-col font-['Be_Vietnam_Pro:Regular',sans-serif] h-[16px] justify-center leading-[0] not-italic relative shrink-0 text-[#64748b] text-[12px] text-center w-[512.09px]">
-                  <p className="leading-[16px]">© 2024 Food Bite Restaurant. All rights reserved. Designed for the crunch lovers of Wah.</p>
+                  <p className="leading-[16px]">© 2026 Manager's Slice. All rights reserved. Designed for the lovers of food in Islamabad.</p>
                 </div>
               </div>
             </div>
@@ -624,13 +624,13 @@ export default function Body() {
               <div className="content-stretch flex flex-col items-start max-w-[512px] relative shrink-0 w-[512px]" data-name="Container">
                 <div className="flex flex-col font-['Be_Vietnam_Pro:Regular',sans-serif] h-[56px] justify-center leading-[28px] not-italic relative shrink-0 text-[#cbd5e1] text-[18px] w-[511.7px]">
                   <p className="mb-0">Experience the finest hand-crafted burgers, crispy broast,</p>
-                  <p>and authentic stone-fired pizzas in Wah Cantt</p>
+                  <p>and authentic stone-fired pizzas in Islamabad</p>
                 </div>
               </div>
               <div className="content-stretch flex gap-[16px] items-start pt-[8px] relative shrink-0 w-full" data-name="Container">
                 <div className="bg-[#f5a623] content-stretch flex flex-col items-center justify-center pb-[18.5px] pt-[17.5px] px-[32px] relative rounded-[24px] shrink-0" data-name="Button">
                   <div className="absolute bg-[rgba(255,255,255,0)] inset-0 rounded-[24px] shadow-[0px_20px_25px_-5px_rgba(0,0,0,0.1),0px_8px_10px_-6px_rgba(0,0,0,0.1)]" data-name="Button:shadow" />
-                  <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[18px] text-center w-[97.8px]">
+                  <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[18px] text-center w-[97.8px]">
                     <p className="leading-[28px]">Order Now</p>
                   </div>
                 </div>
@@ -645,7 +645,7 @@ export default function Body() {
           </div>
         </div>
       </div>
-      <div className="absolute bg-[#3a1f0e] h-[448px] left-[24px] overflow-clip right-[24px] rounded-[24px] top-[2106px]" data-name="Section">
+      <div className="absolute bg-[#171717] h-[448px] left-[24px] overflow-clip right-[24px] rounded-[24px] top-[2106px]" data-name="Section">
         <div className="absolute inset-0 opacity-10" data-name="Gradient" style={{ backgroundImage: "url('data:image/svg+xml;utf8,<svg viewBox=\\'0 0 1232 448\\' xmlns=\\'http://www.w3.org/2000/svg\\' preserveAspectRatio=\\'none\\'><rect x=\\'0\\' y=\\'0\\' height=\\'100%\\' width=\\'100%\\' fill=\\'url(%23grad)\\' opacity=\\'1\\'/><defs><radialGradient id=\\'grad\\' gradientUnits=\\'userSpaceOnUse\\' cx=\\'0\\' cy=\\'0\\' r=\\'10\\' gradientTransform=\\'matrix(159.71 0 0 58.077 -50717 -18443)\\'><stop stop-color=\\'rgba(255,255,255,0.2)\\' offset=\\'0.016071\\'/><stop stop-color=\\'rgba(255,255,255,0)\\' offset=\\'0.016071\\'/></radialGradient></defs></svg>')" }} />
         <div className="-translate-y-1/2 absolute content-stretch flex flex-col gap-[13px] items-start left-[80px] max-w-[576px] top-[calc(50%-2px)]" data-name="Container">
           <div className="bg-[rgba(245,166,35,0.2)] content-stretch flex items-start px-[16px] py-[3.5px] relative rounded-[9999px] shrink-0" data-name="Overlay">
@@ -674,7 +674,7 @@ export default function Body() {
             </div>
             <div className="bg-[#f5a623] content-stretch flex flex-col items-center justify-center px-[40px] py-[16px] relative rounded-[24px] shrink-0" data-name="Button">
               <div className="absolute bg-[rgba(255,255,255,0)] inset-0 rounded-[24px] shadow-[0px_10px_15px_-3px_rgba(0,0,0,0.1),0px_4px_6px_-4px_rgba(0,0,0,0.1)]" data-name="Button:shadow" />
-              <div className="flex flex-col font-['Be_Vietnam_Pro:Black',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[18px] text-center w-[145.56px]">
+              <div className="flex flex-col font-['Be_Vietnam_Pro:Black',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[18px] text-center w-[145.56px]">
                 <p className="leading-[28px]">Claim Deal Now</p>
               </div>
             </div>
@@ -707,13 +707,13 @@ export default function Body() {
             </div>
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[303.63px]" data-name="Container">
               <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Heading 3">
-                <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[24px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[16px] w-[227.08px]">
+                <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[24px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[16px] w-[227.08px]">
                   <p className="leading-[24px]">Free Delivery on First Order!</p>
                 </div>
               </div>
               <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-name="Container">
-                <div className="flex flex-col font-['Be_Vietnam_Pro:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#64748b] text-[14px] w-[303.63px]">
-                  <p className="leading-[20px]">Limited time offer for new customers in Wah.</p>
+                <div className="flex flex-col font-['Be_Vietnam_Pro:Regular',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#64748b] text-[14px] w-[350.63px]">
+                  <p className="leading-[20px]">Limited time offer for new customers in Islamabad.</p>
                 </div>
               </div>
             </div>
@@ -728,7 +728,7 @@ export default function Body() {
                 </div>
               </div>
               <div className="content-stretch flex flex-col items-center relative shrink-0 w-full" data-name="Container">
-                <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[18px] text-center w-[65.58px]">
+                <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[18px] text-center w-[65.58px]">
                   <p className="leading-[28px]">⭐ 4.7/5</p>
                 </div>
               </div>
@@ -742,7 +742,7 @@ export default function Body() {
               </ContainerBackgroundImage5>
               <div className="relative shrink-0" data-name="Container">
                 <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-center pl-[10.38px] pr-[10.37px] relative">
-                  <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[18px] text-center w-[44.7px]">
+                  <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[18px] text-center w-[44.7px]">
                     <p className="leading-[28px]">100+</p>
                   </div>
                 </div>
@@ -757,7 +757,7 @@ export default function Body() {
               </ContainerBackgroundImage5>
               <div className="relative shrink-0" data-name="Container">
                 <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-center pl-[7.85px] pr-[7.86px] relative">
-                  <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[18px] text-center w-[69.95px]">
+                  <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[28px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[18px] text-center w-[69.95px]">
                     <p className="leading-[28px]">Rs. 249</p>
                   </div>
                 </div>
@@ -765,7 +765,7 @@ export default function Body() {
             </div>
           </div>
         </div>
-        <div className="bg-[#3a1f0e] relative rounded-[16px] shrink-0" data-name="Button">
+        <div className="bg-[#171717] relative rounded-[16px] shrink-0" data-name="Button">
           <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-center justify-center px-[24px] py-[8px] relative">
             <div className="flex flex-col font-['Be_Vietnam_Pro:Medium',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-center text-white w-[74.55px]">
               <p className="leading-[20px]">Claim Now</p>
@@ -783,27 +783,27 @@ export default function Body() {
           </div>
           <div className="content-stretch flex gap-[32px] items-center relative shrink-0" data-name="Container">
             <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Link">
-              <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[14px] w-[40.41px]">
+              <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[14px] w-[40.41px]">
                 <p className="leading-[20px]">Home</p>
               </div>
             </div>
             <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Link">
-              <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[14px] w-[37.53px]">
+              <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[14px] w-[37.53px]">
                 <p className="leading-[20px]">Menu</p>
               </div>
             </div>
             <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Link">
-              <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[14px] w-[43.63px]">
+              <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[14px] w-[43.63px]">
                 <p className="leading-[20px]">About</p>
               </div>
             </div>
             <div className="content-stretch flex flex-col items-start relative shrink-0" data-name="Link">
-              <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#3a1f0e] text-[14px] w-[58.56px]">
+              <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[#171717] text-[14px] w-[58.56px]">
                 <p className="leading-[20px]">Contact</p>
               </div>
             </div>
           </div>
-          <div className="bg-[#3a1f0e] content-stretch flex flex-col items-center justify-center px-[24px] py-[8px] relative rounded-[16px] shrink-0" data-name="Button">
+          <div className="bg-[#171717] content-stretch flex flex-col items-center justify-center px-[24px] py-[8px] relative rounded-[16px] shrink-0" data-name="Button">
             <div className="absolute bg-[rgba(255,255,255,0)] inset-0 rounded-[16px] shadow-[0px_4px_6px_-1px_rgba(0,0,0,0.1),0px_2px_4px_-2px_rgba(0,0,0,0.1)]" data-name="Button:shadow" />
             <div className="flex flex-col font-['Be_Vietnam_Pro:Bold',sans-serif] h-[20px] justify-center leading-[0] not-italic relative shrink-0 text-[14px] text-center text-white w-[76.06px]">
               <p className="leading-[20px]">Order Now</p>

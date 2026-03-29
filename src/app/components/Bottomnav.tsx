@@ -47,7 +47,7 @@ export function BottomNav() {
                 gap: "2px",
                 height: "100%",
                 textDecoration: "none",
-                color: active ? "#ffffff" : "#3B1F0E",
+                color: active ? "#ffffff" : "#171717",
                 opacity: active ? 1 : 0.75,
                 position: "relative",
               }}
@@ -72,7 +72,7 @@ export function BottomNav() {
                     position: "absolute",
                     top: "-8px",
                     right: "-8px",
-                    backgroundColor: "#3B1F0E",
+                    backgroundColor: "#171717",
                     color: "#ffffff",
                     fontSize: "9px",
                     fontWeight: "900",
@@ -92,7 +92,7 @@ export function BottomNav() {
                 fontSize: "10px",
                 fontWeight: "700",
                 lineHeight: 1,
-                color: active ? "#ffffff" : "#3B1F0E",
+                color: active ? "#ffffff" : "#171717",
               }}>
                 {label}
               </span>

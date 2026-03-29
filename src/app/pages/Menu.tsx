@@ -46,11 +46,11 @@ function PizzaCard({ item, category }: { item: MenuItem; category: string }) {
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all group">
       <div className="relative h-40 sm:h-48 overflow-hidden">
         <img src={item.image} alt={item.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-        {item.badge && <span className="absolute top-2 left-2 bg-[#3B1F0E] text-[#F5A623] text-[10px] font-bold px-2 py-0.5 rounded-full">{item.badge}</span>}
-        <span className="absolute top-2 right-2 bg-[#F5A623] text-[#3B1F0E] text-[10px] font-bold px-2 py-0.5 rounded-full">🍕 Pizza</span>
+        {item.badge && <span className="absolute top-2 left-2 bg-[#171717] text-[#F5A623] text-[10px] font-bold px-2 py-0.5 rounded-full">{item.badge}</span>}
+        <span className="absolute top-2 right-2 bg-[#F5A623] text-[#171717] text-[10px] font-bold px-2 py-0.5 rounded-full">🍕 Pizza</span>
       </div>
       <div className="p-3 sm:p-5">
-        <h3 className="font-bold text-[15px] sm:text-[17px] text-[#3B1F0E] mb-1">{item.name}</h3>
+        <h3 className="font-bold text-[15px] sm:text-[17px] text-[#171717] mb-1">{item.name}</h3>
         {item.description && (
           <p className="text-gray-500 text-[12px] sm:text-[13px] mb-3 leading-relaxed line-clamp-2">{item.description}</p>
         )}
@@ -58,7 +58,7 @@ function PizzaCard({ item, category }: { item: MenuItem; category: string }) {
           {sizes.map((size) => (
             <button key={size.label} onClick={() => setSelectedSize(size)}
               className={`flex-1 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-[12px] font-bold border-2 transition-all ${
-                selectedSize.label === size.label ? "bg-[#F5A623] border-[#F5A623] text-[#3B1F0E]" : "bg-white border-gray-200 text-gray-500"
+                selectedSize.label === size.label ? "bg-[#F5A623] border-[#F5A623] text-[#171717]" : "bg-white border-gray-200 text-gray-500"
               }`}>
               {size.label}
             </button>
@@ -71,7 +71,7 @@ function PizzaCard({ item, category }: { item: MenuItem; category: string }) {
           </div>
           <button
             onClick={() => addItem({ id: `${item.id}-${selectedSize.label.toLowerCase()}`, name: `${item.name} (${selectedSize.label})`, priceDisplay: `Rs. ${selectedSize.price}`, priceValue: selectedSize.price, image: item.image, category })}
-            className="bg-[#F5A623] text-[#3B1F0E] px-3 sm:px-4 py-1.5 sm:py-2 rounded-full font-bold text-[12px] sm:text-[13px] hover:bg-[#e09515] transition-all flex items-center gap-1 active:scale-95"
+            className="bg-[#F5A623] text-[#171717] px-3 sm:px-4 py-1.5 sm:py-2 rounded-full font-bold text-[12px] sm:text-[13px] hover:bg-[#e09515] transition-all flex items-center gap-1 active:scale-95"
           >
             <Plus size={13} /> Add
           </button>
@@ -87,10 +87,10 @@ function ItemCard({ item, category }: { item: MenuItem; category: string }) {
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all group">
       <div className="relative h-40 sm:h-48 overflow-hidden">
         <img src={item.image} alt={item.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-        {item.badge && <span className="absolute top-2 left-2 bg-[#3B1F0E] text-[#F5A623] text-[10px] font-bold px-2 py-0.5 rounded-full">{item.badge}</span>}
+        {item.badge && <span className="absolute top-2 left-2 bg-[#171717] text-[#F5A623] text-[10px] font-bold px-2 py-0.5 rounded-full">{item.badge}</span>}
       </div>
       <div className="p-3 sm:p-5">
-        <h3 className="font-bold text-[15px] sm:text-[17px] text-[#3B1F0E] mb-1">{item.name}</h3>
+        <h3 className="font-bold text-[15px] sm:text-[17px] text-[#171717] mb-1">{item.name}</h3>
         {item.description && (
           <p className="text-gray-500 text-[12px] sm:text-[13px] mb-3 leading-relaxed line-clamp-2">{item.description}</p>
         )}
@@ -98,7 +98,7 @@ function ItemCard({ item, category }: { item: MenuItem; category: string }) {
           <span className="font-black text-[16px] sm:text-[18px] text-[#F5A623]">{item.priceDisplay}</span>
           <button
             onClick={() => addItem({ id: item.id, name: item.name, priceDisplay: item.priceDisplay, priceValue: item.priceValue, image: item.image, category })}
-            className="bg-[#F5A623] text-[#3B1F0E] px-3 sm:px-4 py-1.5 sm:py-2 rounded-full font-bold text-[12px] sm:text-[13px] hover:bg-[#e09515] transition-all flex items-center gap-1 active:scale-95"
+            className="bg-[#F5A623] text-[#171717] px-3 sm:px-4 py-1.5 sm:py-2 rounded-full font-bold text-[12px] sm:text-[13px] hover:bg-[#e09515] transition-all flex items-center gap-1 active:scale-95"
           >
             <Plus size={13} /> Add
           </button>
@@ -118,7 +118,7 @@ const menuData: Record<string, MenuItem[]> = {
     { id: "popular-margherita-pizza", name: "Margherita Pizza", priceDisplay: "from Rs. 499", priceValue: 499,  description: "Classic cheese pizza",                      image: pizzaImg,    badge: "🔥 Popular", isPizza: true, sizes: [{ label: "Small", price: 399 }, { label: "Medium", price: 499 }, { label: "Large", price: 749 }] },
   ],
   Deals: [
-    { id: "deal-five-ka-fifteen", name: "Five Ka Fifteen Deal", priceDisplay: "Rs. 2,100", priceValue: 2100, description: "5 Zinger Burgers — Best value in Wah!", image: dealimage, badge: "💥 Deal" },
+    { id: "deal-five-ka-fifteen", name: "Five Ka Fifteen Deal", priceDisplay: "Rs. 2,100", priceValue: 2100, description: "5 Zinger Burgers — Best value in Islamabad!", image: dealimage, badge: "💥 Deal" },
   ],
   Sandwiches: [
     { id: "sandwich-grill-shark",   name: "Grill & Shark",  priceDisplay: "Rs. 550", priceValue: 550, description: "Grilled chicken with special sauce",               image: sandwichImg },
@@ -225,9 +225,9 @@ export function Menu() {
   };
 
   return (
-    <div className="bg-[#FFF8F0]">
+    <div className="bg-[#FAFAFA]">
       {/* Hero */}
-      <div className="bg-[#3B1F0E] text-white py-8 sm:py-14">
+      <div className="bg-[#171717] text-white py-8 sm:py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="font-['Montserrat'] font-black text-[30px] sm:text-[42px] md:text-[52px]">Our Full Menu</h1>
           <p className="text-gray-300 mt-2 sm:mt-3 text-[14px] sm:text-[17px]">Explore our delicious range of Pakistani fast food</p>
@@ -241,7 +241,7 @@ export function Menu() {
             {categories.map((category) => (
               <button key={category} onClick={() => scrollToCategory(category)}
                 className={`px-3 sm:px-5 py-1.5 sm:py-2 rounded-full font-semibold text-[12px] sm:text-[13px] whitespace-nowrap transition-all ${
-                  activeCategory === category ? "bg-[#F5A623] text-[#3B1F0E] shadow-sm" : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                  activeCategory === category ? "bg-[#F5A623] text-[#171717] shadow-sm" : "bg-gray-100 text-gray-600 hover:bg-gray-200"
                 }`}>
                 {category}
               </button>
@@ -256,7 +256,7 @@ export function Menu() {
           <section key={category} ref={(el) => { sectionRefs.current[category] = el; }} className="mb-10 sm:mb-16">
             <div className="flex items-center gap-2 sm:gap-3 mb-4 sm:mb-7">
               <div className="w-1 h-7 sm:h-8 bg-[#F5A623] rounded-full" />
-              <h2 className="font-['Montserrat'] font-black text-[22px] sm:text-[28px] text-[#3B1F0E]">{category}</h2>
+              <h2 className="font-['Montserrat'] font-black text-[22px] sm:text-[28px] text-[#171717]">{category}</h2>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
               {menuData[category].map((item) =>

@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { Minus, Plus, Trash2, ShoppingCart, ArrowLeft } from "lucide-react";
 import { useCart } from "../context/CartContext";
 
-const WHATSAPP_NUMBER = "923420564739";
+const WHATSAPP_NUMBER = "923391110028";
 const DELIVERY_FEE = 150;
 
 export function Cart() {
@@ -13,7 +13,7 @@ export function Cart() {
   const handleWhatsappCheckout = () => {
     if (items.length === 0) return;
     const lines = [
-      "Assalam o Alaikum Food Bite 👋", "",
+      "Assalam o Alaikum Manager's Slice 👋", "",
       "I want to place this order:", "",
       ...items.map((item) => `• ${item.name} x${item.quantity} — Rs. ${item.priceValue * item.quantity}`),
       "", `Subtotal: Rs. ${totalPrice}`, `Delivery Fee: Rs. ${DELIVERY_FEE}`, `Total: Rs. ${grandTotal}`, "",
@@ -28,11 +28,11 @@ export function Cart() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-10 pb-2">
         <div className="flex items-center gap-3 mb-2">
           <div className="w-1 h-7 sm:h-8 bg-[#F5A623] rounded-full" />
-          <h1 className="font-['Montserrat'] font-black text-[24px] sm:text-[32px] md:text-[36px] text-[#3B1F0E] uppercase tracking-wide">
+          <h1 className="font-['Montserrat'] font-black text-[24px] sm:text-[32px] md:text-[36px] text-[#171717] uppercase tracking-wide">
             Your Cart
           </h1>
         </div>
-        <Link to="/menu" className="inline-flex items-center gap-2 text-[#3B1F0E] font-semibold text-[13px] sm:text-[14px] hover:text-[#F5A623] transition-colors mt-1">
+        <Link to="/menu" className="inline-flex items-center gap-2 text-[#171717] font-semibold text-[13px] sm:text-[14px] hover:text-[#F5A623] transition-colors mt-1">
           <ArrowLeft size={15} /> Continue Shopping
         </Link>
       </div>
@@ -41,9 +41,9 @@ export function Cart() {
         {items.length === 0 ? (
           <div className="bg-white rounded-3xl shadow-sm p-10 sm:p-16 text-center">
             <ShoppingCart size={52} className="mx-auto text-gray-200 mb-5" />
-            <h2 className="font-['Montserrat'] font-black text-[20px] sm:text-[24px] text-[#3B1F0E] mb-3">Your cart is empty</h2>
+            <h2 className="font-['Montserrat'] font-black text-[20px] sm:text-[24px] text-[#171717] mb-3">Your cart is empty</h2>
             <p className="text-gray-500 text-[14px] mb-6">Add some delicious items from our menu!</p>
-            <Link to="/menu" className="inline-block bg-[#F5A623] text-[#3B1F0E] px-6 py-3 rounded-full font-bold text-[15px] hover:bg-[#e09515] transition-all">
+            <Link to="/menu" className="inline-block bg-[#F5A623] text-[#171717] px-6 py-3 rounded-full font-bold text-[15px] hover:bg-[#e09515] transition-all">
               Browse Menu
             </Link>
           </div>
@@ -57,7 +57,7 @@ export function Cart() {
                   <div key={item.id} className={`flex items-center gap-3 sm:gap-5 p-3 sm:p-6 ${idx < items.length - 1 ? "border-b border-gray-100" : ""}`}>
                     <img src={item.image} alt={item.name} className="w-[70px] h-[70px] sm:w-[90px] sm:h-[90px] rounded-xl sm:rounded-2xl object-cover flex-shrink-0" />
                     <div className="flex-1 min-w-0">
-                      <h3 className="font-bold text-[14px] sm:text-[17px] text-[#3B1F0E] mb-0.5 truncate">{item.name}</h3>
+                      <h3 className="font-bold text-[14px] sm:text-[17px] text-[#171717] mb-0.5 truncate">{item.name}</h3>
                       {item.category && <p className="text-[11px] sm:text-[12px] text-gray-400 mb-1">{item.category}</p>}
                       <p className="text-[#F5A623] font-bold text-[13px] sm:text-[16px]">Rs. {item.priceValue}</p>
                     </div>
@@ -67,14 +67,14 @@ export function Cart() {
                         className="w-[28px] h-[28px] sm:w-[32px] sm:h-[32px] rounded-full border-2 border-gray-200 flex items-center justify-center hover:border-[#F5A623] hover:text-[#F5A623] transition-colors active:scale-95">
                         <Minus size={12} />
                       </button>
-                      <span className="font-bold text-[14px] sm:text-[16px] text-[#3B1F0E] w-[20px] text-center">{item.quantity}</span>
+                      <span className="font-bold text-[14px] sm:text-[16px] text-[#171717] w-[20px] text-center">{item.quantity}</span>
                       <button onClick={() => addItem({ id: item.id, name: item.name, priceDisplay: item.priceDisplay, priceValue: item.priceValue, image: item.image, category: item.category })}
                         className="w-[28px] h-[28px] sm:w-[32px] sm:h-[32px] rounded-full bg-[#F5A623] flex items-center justify-center hover:bg-[#e09515] transition-colors active:scale-95">
-                        <Plus size={12} className="text-[#3B1F0E]" />
+                        <Plus size={12} className="text-[#171717]" />
                       </button>
                     </div>
                     <div className="text-right flex-shrink-0 ml-1 sm:ml-4">
-                      <p className="font-bold text-[14px] sm:text-[17px] text-[#3B1F0E]">Rs. {item.priceValue * item.quantity}</p>
+                      <p className="font-bold text-[14px] sm:text-[17px] text-[#171717]">Rs. {item.priceValue * item.quantity}</p>
                       <button onClick={() => removeItem(item.id)}
                         className="text-red-400 hover:text-red-600 transition-colors mt-1 text-[11px] font-medium flex items-center gap-0.5 ml-auto">
                         <Trash2 size={11} /> Remove
@@ -93,13 +93,13 @@ export function Cart() {
             {/* Order Summary */}
             <div className="lg:w-[380px] flex-shrink-0">
               <div className="bg-white rounded-2xl sm:rounded-3xl shadow-sm p-5 sm:p-8 lg:sticky lg:top-24">
-                <h2 className="font-['Montserrat'] font-black text-[18px] sm:text-[22px] text-[#3B1F0E] mb-4 sm:mb-6">Order Summary</h2>
+                <h2 className="font-['Montserrat'] font-black text-[18px] sm:text-[22px] text-[#171717] mb-4 sm:mb-6">Order Summary</h2>
 
                 <div className="border-b border-[#F5A623] mb-4 pb-4 space-y-2 sm:space-y-3">
                   {items.map((item) => (
                     <div key={item.id} className="flex justify-between text-[12px] sm:text-[14px]">
                       <span className="text-gray-600 truncate mr-2">{item.name} x{item.quantity}</span>
-                      <span className="font-semibold text-[#3B1F0E] flex-shrink-0">Rs. {item.priceValue * item.quantity}</span>
+                      <span className="font-semibold text-[#171717] flex-shrink-0">Rs. {item.priceValue * item.quantity}</span>
                     </div>
                   ))}
                 </div>
@@ -107,14 +107,14 @@ export function Cart() {
                 <div className="space-y-2 sm:space-y-3 mb-5 sm:mb-6">
                   <div className="flex justify-between text-[13px] sm:text-[15px]">
                     <span className="text-gray-500">Subtotal</span>
-                    <span className="font-semibold text-[#3B1F0E]">Rs. {totalPrice}</span>
+                    <span className="font-semibold text-[#171717]">Rs. {totalPrice}</span>
                   </div>
                   <div className="flex justify-between text-[13px] sm:text-[15px]">
                     <span className="text-gray-500">Delivery Fee</span>
-                    <span className="font-semibold text-[#3B1F0E]">Rs. {DELIVERY_FEE}</span>
+                    <span className="font-semibold text-[#171717]">Rs. {DELIVERY_FEE}</span>
                   </div>
                   <div className="border-t border-gray-100 pt-2 sm:pt-3 flex justify-between">
-                    <span className="font-['Montserrat'] font-black text-[16px] sm:text-[18px] text-[#3B1F0E]">Total</span>
+                    <span className="font-['Montserrat'] font-black text-[16px] sm:text-[18px] text-[#171717]">Total</span>
                     <span className="font-['Montserrat'] font-black text-[20px] sm:text-[22px] text-[#F5A623]">Rs. {grandTotal}</span>
                   </div>
                 </div>
@@ -129,10 +129,10 @@ export function Cart() {
 
                 <p className="text-[10px] sm:text-[11px] text-gray-400 text-center mt-2 sm:mt-3">By proceeding, you agree to our Terms & Conditions.</p>
 
-                <div className="mt-4 sm:mt-5 bg-[#FFF8F0] rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-start gap-2 sm:gap-3">
+                <div className="mt-4 sm:mt-5 bg-[#FAFAFA] rounded-xl sm:rounded-2xl p-3 sm:p-4 flex items-start gap-2 sm:gap-3">
                   <span className="text-lg sm:text-xl">🛵</span>
                   <p className="text-[12px] sm:text-[13px] text-gray-600 leading-relaxed">
-                    Fastest delivery available in <strong className="text-[#3B1F0E]">Wah Cantt</strong> area!
+                    Fastest delivery available in <strong className="text-[#171717]">Islamabad</strong> area!
                   </p>
                 </div>
               </div>

@@ -13,22 +13,22 @@ const imgHero =
   "https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=1200";
 
 const popularItems = [
-  { id: "popular-zinger-burger",    name: "Zinger Burger",    price: "Rs. 449", priceValue: 449, img: zinger,  category: "Burgers"  },
-  { id: "popular-fajita-pizza",     name: "Fajita Pizza",     price: "Rs. 599", priceValue: 599, img: fajita,  category: "Pizza"    },
-  { id: "popular-zinger-shawarma",  name: "Zinger Shawarma",  price: "Rs. 429", priceValue: 429, img: shwarma, category: "Shawarma" },
-  { id: "popular-bbq-pizza",        name: "BBQ Pizza",        price: "Rs. 599", priceValue: 599, img: bbq,     category: "Pizza"    },
-  { id: "popular-quarter-broast",   name: "Quarter Broast",   price: "Rs. 849", priceValue: 849, img: broast,  category: "Broast"   },
-  { id: "popular-margherita-pizza", name: "Margherita Pizza", price: "Rs. 499", priceValue: 499, img: pizza,   category: "Pizza"    },
+  { id: "popular-zinger-burger", name: "Zinger Burger", price: "Rs. 449", priceValue: 449, img: zinger, category: "Burgers" },
+  { id: "popular-fajita-pizza", name: "Fajita Pizza", price: "Rs. 599", priceValue: 599, img: fajita, category: "Pizza" },
+  { id: "popular-zinger-shawarma", name: "Zinger Shawarma", price: "Rs. 429", priceValue: 429, img: shwarma, category: "Shawarma" },
+  { id: "popular-bbq-pizza", name: "BBQ Pizza", price: "Rs. 599", priceValue: 599, img: bbq, category: "Pizza" },
+  { id: "popular-quarter-broast", name: "Quarter Broast", price: "Rs. 849", priceValue: 849, img: broast, category: "Broast" },
+  { id: "popular-margherita-pizza", name: "Margherita Pizza", price: "Rs. 499", priceValue: 499, img: pizza, category: "Pizza" },
 ];
 
 const categoryIcons = [
-  { name: "Burgers",    emoji: "🍔", menuSection: "Burgers"    },
-  { name: "Pizza",      emoji: "🍕", menuSection: "Pizza"      },
-  { name: "Broast",     emoji: "🍗", menuSection: "Broast"     },
-  { name: "Shawarma",   emoji: "🌯", menuSection: "Shawarma"   },
-  { name: "Pasta",      emoji: "🍝", menuSection: "Pasta"      },
-  { name: "Fries",      emoji: "🍟", menuSection: "Fries"      },
-  { name: "Wraps",      emoji: "🌮", menuSection: "Wraps"      },
+  { name: "Burgers", emoji: "🍔", menuSection: "Burgers" },
+  { name: "Pizza", emoji: "🍕", menuSection: "Pizza" },
+  { name: "Broast", emoji: "🍗", menuSection: "Broast" },
+  { name: "Shawarma", emoji: "🌯", menuSection: "Shawarma" },
+  { name: "Pasta", emoji: "🍝", menuSection: "Pasta" },
+  { name: "Fries", emoji: "🍟", menuSection: "Fries" },
+  { name: "Wraps", emoji: "🌮", menuSection: "Wraps" },
   { name: "Sandwiches", emoji: "🥪", menuSection: "Sandwiches" },
 ];
 
@@ -51,7 +51,7 @@ export function Home() {
   };
 
   return (
-    <div className="bg-[#FFF8F0] relative min-h-screen">
+    <div className="bg-[#FAFAFA] relative min-h-screen">
 
       {/* ── HERO ── */}
       <section className="relative h-[480px] sm:h-[560px] md:h-[600px] flex items-center overflow-hidden">
@@ -63,18 +63,18 @@ export function Home() {
           <div className="max-w-[580px]">
             <div className="mb-4 sm:mb-6">
               <p className="font-['Be_Vietnam_Pro'] font-black text-[40px] sm:text-[56px] md:text-[72px] leading-[1] text-white">
-                Taste the Crunch.
+                Manager's
               </p>
               <p className="font-['Be_Vietnam_Pro'] font-black text-[40px] sm:text-[56px] md:text-[72px] leading-[1] text-[#f5a623]">
-                Feel the Bite.
+                Slice
               </p>
             </div>
             <p className="font-['Be_Vietnam_Pro'] text-[14px] sm:text-[16px] md:text-[18px] text-[#cbd5e1] mb-6 max-w-[400px]">
-              The finest hand-crafted burgers, crispy broast, and stone-fired pizzas in Wah Cantt.
+              Artisan pizza and calzones made from scratch — by someone who spent years perfecting the craft at Broadway. No shortcuts. No compromise.
             </p>
             <div className="flex gap-3">
               <Link to="/contact" className="bg-[#f5a623] px-5 sm:px-8 py-3 sm:py-4 rounded-[20px] shadow-lg hover:bg-[#e09515] transition-all active:scale-95">
-                <span className="font-bold text-[14px] sm:text-[16px] text-[#3a1f0e]">Order Now</span>
+                <span className="font-bold text-[14px] sm:text-[16px] text-[#171717]">Order Now</span>
               </Link>
               <Link to="/menu" className="border-2 border-white/50 px-5 sm:px-8 py-3 sm:py-4 rounded-[20px] hover:bg-white/10 transition-all backdrop-blur-sm">
                 <span className="font-bold text-[14px] sm:text-[16px] text-white">View Menu</span>
@@ -91,25 +91,25 @@ export function Home() {
           <div className="flex items-center gap-3 mb-4 sm:mb-0 sm:flex-row flex-row">
             <div className="bg-[#f5a623]/20 p-2.5 rounded-full text-xl flex-shrink-0">🛵</div>
             <div>
-              <p className="font-bold text-[14px] sm:text-[16px] text-[#3a1f0e]">Free Delivery on First Order!</p>
-              <p className="text-[12px] sm:text-[14px] text-[#64748b]">Limited time offer for new customers in Wah.</p>
+              <p className="font-bold text-[14px] sm:text-[16px] text-[#171717]">Free Delivery on First Order!</p>
+              <p className="text-[12px] sm:text-[14px] text-[#64748b]">Limited time offer for new customers in Islamabad.</p>
             </div>
           </div>
           {/* Stats row — scrollable on tiny screens */}
           <div className="flex items-center justify-between mt-3 pt-3 border-t border-gray-100 sm:hidden">
             <div className="text-center">
               <p className="text-[10px] font-bold uppercase tracking-widest text-[#64748b]">Rating</p>
-              <p className="font-bold text-[15px] text-[#3a1f0e]">⭐ 4.7</p>
+              <p className="font-bold text-[15px] text-[#171717]">⭐ 4.7</p>
             </div>
             <div className="text-center">
               <p className="text-[10px] font-bold uppercase tracking-widest text-[#64748b]">Reviews</p>
-              <p className="font-bold text-[15px] text-[#3a1f0e]">100+</p>
+              <p className="font-bold text-[15px] text-[#171717]">100+</p>
             </div>
             <div className="text-center">
               <p className="text-[10px] font-bold uppercase tracking-widest text-[#64748b]">Min Order</p>
-              <p className="font-bold text-[15px] text-[#3a1f0e]">Rs. 249</p>
+              <p className="font-bold text-[15px] text-[#171717]">Rs. 249</p>
             </div>
-            <Link to="/contact" className="bg-[#3a1f0e] text-white font-semibold text-[12px] px-4 py-2 rounded-full">
+            <Link to="/contact" className="bg-[#171717] text-white font-semibold text-[12px] px-4 py-2 rounded-full">
               Claim
             </Link>
           </div>
@@ -117,18 +117,18 @@ export function Home() {
           <div className="hidden sm:flex items-center divide-x divide-gray-200 mt-0">
             <div className="px-6 text-center">
               <p className="text-[11px] font-bold uppercase tracking-widest text-[#64748b] mb-1">Rating</p>
-              <p className="font-bold text-[18px] text-[#3a1f0e]">⭐ 4.7/5</p>
+              <p className="font-bold text-[18px] text-[#171717]">⭐ 4.7/5</p>
             </div>
             <div className="px-6 text-center">
               <p className="text-[11px] font-bold uppercase tracking-widest text-[#64748b] mb-1">Reviews</p>
-              <p className="font-bold text-[18px] text-[#3a1f0e]">100+</p>
+              <p className="font-bold text-[18px] text-[#171717]">100+</p>
             </div>
             <div className="px-6 text-center">
               <p className="text-[11px] font-bold uppercase tracking-widest text-[#64748b] mb-1">Min. Order</p>
-              <p className="font-bold text-[18px] text-[#3a1f0e]">Rs. 249</p>
+              <p className="font-bold text-[18px] text-[#171717]">Rs. 249</p>
             </div>
             <div className="pl-6">
-              <Link to="/contact" className="bg-[#3a1f0e] text-white font-semibold text-[14px] px-5 py-2 rounded-full hover:bg-[#2a150a] transition-colors whitespace-nowrap">
+              <Link to="/contact" className="bg-[#171717] text-white font-semibold text-[14px] px-5 py-2 rounded-full hover:bg-[#2a150a] transition-colors whitespace-nowrap">
                 Claim Now
               </Link>
             </div>
@@ -136,10 +136,10 @@ export function Home() {
         </div>
       </div>
 
-      {/* ── WHY FOOD BITE ── */}
+      {/* ── WHY MANAGER'S SLICE ── */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-16">
         <div className="mb-6 sm:mb-10">
-          <p className="font-['Be_Vietnam_Pro'] font-black text-[26px] sm:text-[36px] text-[#3a1f0e]">Why Food Bite?</p>
+          <p className="font-['Be_Vietnam_Pro'] font-black text-[26px] sm:text-[36px] text-[#171717]">Why Manager's Slice?</p>
           <p className="font-['Be_Vietnam_Pro'] text-[14px] sm:text-[16px] text-[#64748b] mt-1">We ensure quality and speed in every single bite.</p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -163,7 +163,7 @@ export function Home() {
       <section className="bg-[rgba(58,31,14,0.05)] py-10 sm:py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="flex items-center justify-between mb-5 sm:mb-8">
-            <p className="font-['Be_Vietnam_Pro'] font-black text-[20px] sm:text-[24px] text-[#3a1f0e]">Popular Items</p>
+            <p className="font-['Be_Vietnam_Pro'] font-black text-[20px] sm:text-[24px] text-[#171717]">Popular Items</p>
             <Link to="/menu" className="text-[#f5a623] font-semibold text-[13px] sm:text-[14px] hover:underline">View All →</Link>
           </div>
           <div className="overflow-x-auto pb-4 -mx-4 px-4 hide-scrollbar">
@@ -178,7 +178,7 @@ export function Home() {
                     <p className="font-black text-[15px] sm:text-[17px] text-[#f5a623] mb-2">{item.price}</p>
                     <button
                       onClick={() => addItem({ id: item.id, name: item.name, priceDisplay: item.price, priceValue: item.priceValue, image: item.img, category: item.category })}
-                      className="bg-[#3a1f0e] w-full px-3 py-2 rounded-xl hover:bg-[#2a150a] transition-colors font-bold text-[12px] sm:text-[13px] text-white text-center active:scale-95"
+                      className="bg-[#171717] w-full px-3 py-2 rounded-xl hover:bg-[#2a150a] transition-colors font-bold text-[12px] sm:text-[13px] text-white text-center active:scale-95"
                     >
                       + Add to Cart
                     </button>
@@ -192,7 +192,7 @@ export function Home() {
 
       {/* ── BROWSE BY CATEGORY ── */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-16">
-        <p className="font-['Be_Vietnam_Pro'] font-black text-[20px] sm:text-[24px] text-[#3a1f0e] text-center mb-6 sm:mb-10">
+        <p className="font-['Be_Vietnam_Pro'] font-black text-[20px] sm:text-[24px] text-[#171717] text-center mb-6 sm:mb-10">
           Browse by Category
         </p>
         <div className="grid grid-cols-4 sm:grid-cols-4 md:grid-cols-8 gap-2 sm:gap-4">
@@ -211,7 +211,7 @@ export function Home() {
 
       {/* ── DEAL SECTION ── */}
       <section className="mx-3 sm:mx-4 md:mx-6 mb-10 sm:mb-20">
-        <div className="bg-[#3a1f0e] rounded-2xl sm:rounded-[24px] overflow-hidden">
+        <div className="bg-[#171717] rounded-2xl sm:rounded-[24px] overflow-hidden">
           <div className="flex flex-col md:flex-row items-center gap-6 p-6 sm:p-10 md:p-14">
             <div className="flex-1 w-full">
               <div className="bg-[rgba(245,166,35,0.2)] inline-block px-3 py-1 rounded-full mb-3">
@@ -230,7 +230,7 @@ export function Home() {
                 </div>
                 <button
                   onClick={handleClaimDeal}
-                  className="bg-[#f5a623] text-[#3a1f0e] font-black text-[14px] sm:text-[16px] px-6 sm:px-8 py-3 sm:py-4 rounded-2xl sm:rounded-[24px] hover:bg-[#e09515] transition-all hover:scale-105 shadow-lg active:scale-95"
+                  className="bg-[#f5a623] text-[#171717] font-black text-[14px] sm:text-[16px] px-6 sm:px-8 py-3 sm:py-4 rounded-2xl sm:rounded-[24px] hover:bg-[#e09515] transition-all hover:scale-105 shadow-lg active:scale-95"
                 >
                   Claim Deal Now
                 </button>
